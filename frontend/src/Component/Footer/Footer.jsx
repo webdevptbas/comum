@@ -145,11 +145,18 @@ const MainFooter = () => {
                 Jl. Panglima Polim IX No.4, RT./RW/RW.: 1, 7, Melawai, Kec. Kby.
                 Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta.
               </p> */}
-              <div style={{ margin: "20px 0" }}>
+              {/* <div style={{ margin: "20px 0" }}>
                 <p className="footer-title heading5">Comum Panglima Polim</p>
                 <p className="footer-subtitle text-l-regular">
                   Jl. Panglima Polim IX No.4 RT.001 RW.007 Melawai - Kebayoran
                   Baru Jakarta Selatan, DKI Jakarta - 12160
+                </p>
+              </div> */}
+              <div style={{ margin: "20px 0" }}>
+                <p className="footer-title heading5">Comum Barito</p>
+                <p className="footer-subtitle text-l-regular">
+                  Jl. Barito II No.7B, RT.9/RW.7, Kramat Pela, Kec. Kby. Baru,
+                  Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12130
                 </p>
               </div>
               <div style={{ margin: "20px 0" }}>
@@ -216,7 +223,7 @@ const MainFooter = () => {
                   rel="noopener noreferrer"
                 >
                   <div className="socmed-box clickable">
-                    <img className = "shopee" src={ShopeeLogo} alt="Shopee" />
+                    <img className="shopee" src={ShopeeLogo} alt="Shopee" />
                   </div>
                 </a>
               </div>
